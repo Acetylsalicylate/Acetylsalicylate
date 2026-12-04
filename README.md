@@ -4,6 +4,8 @@
 
 [For therapist and in-game purchases for War Thunder](https://patreon.com/acetylsalicylate?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink) (You can consider yourself an investor in education.)
 
+[I am hirer](./portfolio_en.md)|[Я наниматель](.portfolio_ru.md)
+
 # I am リョヴァ🌸
 
 Creator of the most profoundly unprofitable B2B AI SaaS startups. The ultimate LARPer – of all Rus', the entire world, and beyond.  
