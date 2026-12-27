@@ -4,13 +4,13 @@
 
 [For therapist and in-game purchases for War Thunder](https://patreon.com/acetylsalicylate?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink) (You can consider yourself an investor in education.)
 
-[I am hirer ](https://lev-isaev-systems.placidarrow4.chatgpt.site/en)|[ Я наниматель](https://lev-isaev-systems.placidarrow4.chatgpt.site/)
+<!-- [I am hirer ](https://lev-isaev-systems.placidarrow4.chatgpt.site/en)|[ Я наниматель](https://lev-isaev-systems.placidarrow4.chatgpt.site/)
 
-[Less formal ](./portfolio_en.md)|[ Менее формально](./portfolio_ru.md)
+[Less formal ](./portfolio_en.md)|[ Менее формально](./portfolio_ru.md) -->
 # I am リョヴァ🌸
 
 Creator of the most profoundly unprofitable B2B AI SaaS startups. The ultimate LARPer – of all Rus', the entire world, and beyond.  
-自分が蝶の夢を見とるのか、それとも蝶が僕の夢を見とるのか、結局最後までわかへんかった。。。и не только 
+僕が蝶の夢を見とるのか、それとも蝶が僕の夢を見とるのか、結局最後までわかへんかった。。。
 
 #  
 ![Card](./gfon2.png)
